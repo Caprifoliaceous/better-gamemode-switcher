@@ -1,0 +1,12 @@
+{
+  "name": "GameModeSwitcher",
+  "displayName": "GameModeSwitcher",
+  "version": "1.0.0",
+  "author": "LiteLoader 1.12.2 port of the Minecraft 1.16 game mode switcher",
+  "mcversion": "1.12.2",
+  "revision": "1",
+  "description": "Client-side game mode switcher from 1.16+: hold F3 and press F4 to open the game mode picker, press F4 to cycle, release F3 to switch with /gamemode <mode>.",
+  "mixinConfigs": [
+    "mixins.gamemodeswitcher.json"
+  ]
+}

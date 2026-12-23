@@ -1,0 +1,6 @@
+GameModeSwitcher (LiteLoader 1.12.2)
+
+A LiteLoader 1.12.2 port of the F3+F4 game mode switcher added in
+Minecraft 1.16 (net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen).
+The panel layout, selection logic, texts and the gamemode_switcher.png
+texture are taken from Minecraft 1.16.5 (texture (c) Mojang AB).

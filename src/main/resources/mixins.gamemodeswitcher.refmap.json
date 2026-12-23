@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "gamemodeswitcher/mixin/MinecraftMixin": {
+      "processKeyF3(I)Z": "Lbib;c(I)Z"
+    },
+    "gamemodeswitcher/mixin/PlayerControllerMPMixin": {
+      "setGameType": "Lbsa;a(Lams;)V"
+    }
+  }
+}

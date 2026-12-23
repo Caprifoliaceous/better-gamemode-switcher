@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "gamemodeswitcher.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.7",
+  "refmap": "mixins.gamemodeswitcher.refmap.json",
+  "client": [
+    "MinecraftMixin",
+    "PlayerControllerMPMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
